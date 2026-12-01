@@ -1,0 +1,523 @@
+
+/* =====================================
+   1. GLOBAL STYLE
+===================================== */
+
+:root {
+    --primary: #064e3b;
+    --primary-dark: #032f26;
+    --secondary: #c5a253;
+    --light: #f8f6ef;
+    --dark: #17231e;
+    --text-muted: #6b7280;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    background: var(--light);
+    line-height: 1.7;
+}
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+.navbar {
+    background: var(--primary-dark);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: var(--secondary) !important;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    margin-left: 18px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--secondary) !important;
+}
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero-section {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 47, 38, 0.95),
+            rgba(3, 47, 38, 0.55)
+        ),
+        url("../images/hero-touring.jpg");
+        
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    padding: 100px 0;
+}
+
+.hero-label {
+    color: var(--secondary);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    color: #e5e7eb;
+    font-size: 17px;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+/* =====================================
+   4. BUTTON
+===================================== */
+
+.btn-gold {
+    background: var(--secondary);
+    color: var(--primary-dark);
+    border: 2px solid var(--secondary);
+    padding: 13px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-gold:hover {
+    background: transparent;
+    color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-buttons .btn {
+    padding: 13px 30px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* RESPONSIVE HERO BUTTONS */
+@media (max-width: 576px) {
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* =====================================
+   5. GENERAL SECTION
+===================================== */
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-label {
+    color: #a17e35;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-padding h2 {
+    color: var(--primary);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.section-padding p:not(.section-label) {
+    color: var(--text-muted);
+    max-width: 750px;
+}
+
+/* =====================================
+   6. FOOTER
+===================================== */
+
+.footer-section {
+    background: var(--primary-dark);
+    color: #ffffff;
+    text-align: center;
+    padding: 55px 0 25px;
+}
+
+.footer-section h3 {
+    color: var(--secondary);
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: #d1d5db;
+}
+
+.footer-section .copyright {
+    font-size: 13px;
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+/* =====================================
+   7. RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 550px;
+    }
+
+    .hero-content {
+        padding: 75px 15px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+}
+
+/* ABOUT SECTION */
+.about-section {
+    background: #ffffff;
+}
+
+.about-heading {
+    max-width: 750px;
+}
+
+.about-description {
+    color: var(--text-muted);
+    font-size: 16px;
+}
+
+.about-card {
+    height: 100%;
+    padding: 35px 30px;
+    background: var(--light);
+    border: 1px solid #e8e5dc;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--secondary);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.about-number {
+    display: inline-block;
+    color: var(--secondary);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.about-card h3 {
+    color: var(--primary);
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* SCHEDULE SECTION */
+.schedule-section {
+    background: var(--light);
+}
+
+.schedule-heading {
+    max-width: 750px;
+    margin-bottom: 50px;
+}
+
+.schedule-heading h2 {
+    color: var(--primary);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.schedule-heading p:not(.section-label) {
+    color: var(--text-muted);
+}
+
+.schedule-timeline {
+    max-width: 850px;
+    border-left: 2px solid var(--secondary);
+    margin-left: 15px;
+    padding-left: 35px;
+}
+
+.schedule-item {
+    position: relative;
+    display: flex;
+    gap: 25px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border: 1px solid #e8e5dc;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.schedule-item::before {
+    content: "";
+    position: absolute;
+    left: -44px;
+    top: 35px;
+    width: 16px;
+    height: 16px;
+    background: var(--secondary);
+    border: 3px solid var(--light);
+    border-radius: 50%;
+}
+
+.schedule-item:hover {
+    transform: translateX(7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+.schedule-number {
+    color: var(--secondary);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.schedule-status {
+    color: #a17e35;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.schedule-content h3 {
+    color: var(--primary);
+    font-size: 20px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+.schedule-content p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.schedule-note {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* MOBILE SCHEDULE */
+@media (max-width: 576px) {
+    .schedule-timeline {
+        padding-left: 22px;
+        margin-left: 8px;
+    }
+
+    .schedule-item {
+        gap: 15px;
+        padding: 20px 15px;
+    }
+
+    .schedule-item::before {
+        left: -31px;
+    }
+
+    .schedule-number {
+        font-size: 22px;
+    }
+
+    .schedule-content h3 {
+        font-size: 17px;
+    }
+}
+
+/* GOOGLE MAPS BUTTON */
+.route-map-button {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+.route-map-button i {
+    margin-right: 7px;
+}
+
+/* GOOGLE MAPS EMBED */
+.route-map {
+    grid-column: 1 / -1;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 16px 16px 0 0;
+    border-bottom: 3px solid var(--secondary);
+}
+
+.route-map iframe {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border: 0;
+}
+
+/* MOBILE MAP */
+@media (max-width: 768px) {
+    .route-map iframe {
+        height: 300px;
+    }
+}
+
+/* REGISTRATION SECTION */
+.registration-section {
+    background: var(--light);
+}
+
+.registration-heading {
+    max-width: 750px;
+    margin-bottom: 40px;
+}
+
+.registration-heading h2 {
+    color: var(--primary);
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.registration-heading p:not(.section-label) {
+    color: var(--text-muted);
+}
+
+.registration-card {
+    max-width: 900px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e8e5dc;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.04);
+}
+
+.registration-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.registration-card .form-label {
+    color: var(--dark);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.registration-card .form-control {
+    min-height: 48px;
+    padding: 12px 15px;
+    border: 1px solid #d9ded9;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.registration-card textarea.form-control {
+    min-height: 100px;
+}
+
+.registration-card .form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(6, 78, 59, 0.10);
+}
+
+.registration-card hr {
+    margin: 35px 0;
+    border-color: #e8e5dc;
+}
+
+.registration-submit {
+    width: 100%;
+    margin-top: 35px;
+    padding: 15px;
+    font-size: 15px;
+}
+
+/* MOBILE REGISTRATION */
+@media (max-width: 576px) {
+    .registration-card {
+        padding: 25px 18px;
+    }
+
+    .registration-card h3 {
+        font-size: 19px;
+    }
+
+    .registration-card hr {
+        margin: 25px 0;
+    }
+}
